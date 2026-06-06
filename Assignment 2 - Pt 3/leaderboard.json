@@ -1,0 +1,14 @@
+{
+  "leaderboard": [
+    {"name": "Player 1", "score": 1000},
+    {"name": "Player 2", "score": 900},
+    {"name": "Player 3", "score": 800},
+    {"name": "Player 4", "score": 700},
+    {"name": "Player 5", "score": 600},
+    {"name": "Player 6", "score": 500},
+    {"name": "Player 7", "score": 400},
+    {"name": "Player 8", "score": 300},
+    {"name": "Player 9", "score": 200},
+    {"name": "Player 10", "score": 100}
+  ]
+}
